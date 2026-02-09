@@ -1,8 +1,5 @@
 
-
-
-
-🏏 Cricket Performance Analysis Dashboard (Power BI)
+Cricket Performance Analysis Dashboard (Power BI)
 
  Dashboard Link: https://app.powerbi.com/view?r=eyJrIjoiMWFmNDJmZWItNzU2Yi00MzJmLWFjZTItMjhiZjAwNjQ4YWI4IiwidCI6IjIzODk2NDkwLTdlNzMtNGQ1Zi1hZjQ5LTBmMjUwMzQ5NWQ3NSJ9&pageName=64076f322671638269c2
 
