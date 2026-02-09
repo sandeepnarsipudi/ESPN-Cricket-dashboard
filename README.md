@@ -1,9 +1,9 @@
 
-Cricket Performance Analysis Dashboard (Power BI)
+<h2 style="font-size:40px;">Cricket Performance Analysis (Power BI+ Web)</h2>
 
- Dashboard Link: https://app.powerbi.com/view?r=eyJrIjoiMWFmNDJmZWItNzU2Yi00MzJmLWFjZTItMjhiZjAwNjQ4YWI4IiwidCI6IjIzODk2NDkwLTdlNzMtNGQ1Zi1hZjQ5LTBmMjUwMzQ5NWQ3NSJ9&pageName=64076f322671638269c2
+ Link: https://app.powerbi.com/view?r=eyJrIjoiMWFmNDJmZWItNzU2Yi00MzJmLWFjZTItMjhiZjAwNjQ4YWI4IiwidCI6IjIzODk2NDkwLTdlNzMtNGQ1Zi1hZjQ5LTBmMjUwMzQ5NWQ3NSJ9&pageName=64076f322671638269c2
 
- Dashboard Overview
+ Overview
 
 This Power BI dashboard provides an in-depth analysis of **cricket player performance** using real-world data sourced from **ESPN Sports web data**.
 The report helps users understand player effectiveness across **Batting, Bowling, and Fielding** dimensions through interactive visuals and performance metrics.
